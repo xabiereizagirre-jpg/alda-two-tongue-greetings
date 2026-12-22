@@ -1,0 +1,60 @@
+{
+  "capabilities": [
+    {
+      "capability": "code",
+      "source": "uploaded HTML",
+      "outcome": "preserve all four pages and original interactions",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "assets",
+      "source": "Unsplash and inline SVG",
+      "outcome": "preserve existing images and logo",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "languages",
+      "source": "ES / EU translations",
+      "outcome": "preserve bilingual content",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "contact",
+      "source": "simulated submit",
+      "outcome": "replace with private stored submissions and owner notification",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "schema",
+      "source": "none in source",
+      "outcome": "create private contact_submissions",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "auth identities",
+      "source": "none in source",
+      "outcome": "not applicable",
+      "status": "not_applicable",
+      "next_action": null
+    },
+    {
+      "capability": "external providers",
+      "source": "fonts and images",
+      "outcome": "preserve",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "verification",
+      "source": "source experience",
+      "outcome": "check desktop, mobile, pages and contact",
+      "status": "verified",
+      "next_action": null
+    }
+  ]
+}

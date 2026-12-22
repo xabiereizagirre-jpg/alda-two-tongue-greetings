@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Architecture
+- Keep the imported alda2U static content and animations in src/components/alda; page routes select the server-rendered view to preserve the supplied design.
+- Contact submissions use a validated public server function and private Lovable Cloud table; only the server can access messages.

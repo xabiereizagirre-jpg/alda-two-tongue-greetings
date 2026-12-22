@@ -8,6 +8,9 @@
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
+@import "./components/alda/imported.css";
+@source "./components/alda/content.html";
+@source "./components/alda/runtime.js";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -156,3 +159,25 @@
     color: var(--color-foreground);
   }
 }
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Plus Jakarta Sans', sans-serif;
+  --color-alda-navy: #2d4b8e;
+  --color-alda-dark: #1e3363;
+  --color-alda-mint: #88cdc2;
+  --color-alda-mintLight: #e3f4f1;
+  --color-alda-steel: #5d7ea7;
+  --color-alda-slate: #8fa8b8;
+  --color-alda-pearl: #f4f7f8;
+}
+:root {
+  --background: oklch(0.975 0.004 225);
+  --foreground: oklch(0.36 0.035 245);
+  --primary: oklch(0.43 0.12 265);
+  --primary-foreground: oklch(1 0 0);
+  --accent: oklch(0.81 0.065 180);
+}
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-sans); }
+button:disabled { opacity: .55; cursor: wait; }
